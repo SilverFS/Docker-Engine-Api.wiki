@@ -17,7 +17,7 @@ Before we can actually start, we have to make sure to install Docker Compose as 
 Alright, everything is set up! Let's clone the repository and navigate to the folder. Now this is the moment where Taichikuji's magic shines. In order to run the install script, we must first give permissions to *repull-git.sh*. <br />
 `chmod +x repull-git.sh` (this is an example)<br /> 
 
-Then, execute the file using bash. This is an importand script that allows you to not worry about the commands. You just run it, and it should do it's job, which is: <br />
+Then, execute the file using bash. This is an important script that allows you to not worry about the commands. You just run it, and it should do it's job, which is: <br />
 
     1. It removes / stops older versions of the Docker Container for the project if found.
     2. It pulls from the repository the latest version of the project.
